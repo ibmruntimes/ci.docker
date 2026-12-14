@@ -1,7 +1,7 @@
-java version "1.8.0_511"
-Java(TM) SE Runtime Environment (build 8.0.8.75 - pxa6480sr8fp75-20261105_01(SR8 FP75) Small Footprint)
-IBM J9 VM (build 2.9, JRE 1.8.0 Linux amd64-64-Bit Compressed References 20261104_128217 (JIT enabled, AOT enabled)
-OpenJ9   - 07e20848708
-OMR      - 2612b99b8
-IBM      - 7aa13f1)
-JCL - 20261026_01 based on Oracle jdk8u511-b33
+java version "1.8.0_513"
+Java(TM) SE Runtime Environment (build 8.0.8.76 - pxa6480sr8fp76-20261130_01(SR8 FP76) Small Footprint)
+IBM J9 VM (build 2.9, JRE 1.8.0 Linux amd64-64-Bit Compressed References 20261129_128670 (JIT enabled, AOT enabled)
+OpenJ9   - 7bb9b810c27
+OMR      - 5845bbb61
+IBM      - ff1f4c7)
+JCL - 20261105_01 based on Oracle jdk8u513-b04
